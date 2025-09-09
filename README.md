@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌍 World Clock Widget
 
-## Getting Started
+A beautiful, real-time international time zone clock widget built with modern web technologies.
 
-First, run the development server:
+## ✨ Features
+
+- 🏙️ **Multiple Cities**: Choose from Seoul, New York, London, and Tokyo
+- ⏰ **Real-time Updates**: Displays current time with seconds precision
+- 📱 **Responsive Design**: Works perfectly on desktop and mobile devices  
+- 🎨 **Beautiful UI**: Clean card-based design with Tailwind CSS
+- ✨ **Smooth Animations**: Powered by Framer Motion
+- 🔧 **Type-safe**: Built with TypeScript
+
+## 🚀 Live Demo
+
+**[View Live Demo](https://world-clock-widget-6wkt965lg-kiri-lees-projects.vercel.app)**
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS  
+- **Animations**: Framer Motion
+- **Deployment**: Vercel
+
+## 🏃‍♂️ Getting Started
+
+### Prerequisites
+- Node.js 18+ 
+- Yarn or npm
+
+### Installation
 
 ```bash
-npm run dev
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/world-clock-widget.git
+cd world-clock-widget
+
+# Install dependencies
+yarn install
 # or
+npm install
+
+# Run development server
 yarn dev
 # or
-pnpm dev
-# or
-bun dev
+npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+yarn build
+yarn start
+```
 
-## Learn More
+## 📁 Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/
+│   ├── page.tsx          # Main page
+│   ├── layout.tsx        # Root layout
+│   └── globals.css       # Global styles
+├── components/
+│   └── WorldClock.tsx    # Clock widget component
+└── types/
+    └── index.ts          # Type definitions
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Component Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### WorldClock Component
+- **City Selection**: Dropdown to choose timezone
+- **Real-time Clock**: Updates every second
+- **Date Display**: Shows current date in selected timezone  
+- **Smooth Transitions**: Animated city changes
+- **Responsive**: Adapts to all screen sizes
 
-## Deploy on Vercel
+## 🌐 Supported Timezones
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- 🇰🇷 **Seoul** (Asia/Seoul)
+- 🇺🇸 **New York** (America/New_York) 
+- 🇬🇧 **London** (Europe/London)
+- 🇯🇵 **Tokyo** (Asia/Tokyo)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Deployment
+
+This project is optimized for deployment on Vercel:
+
+1. Push your code to GitHub
+2. Import project to Vercel
+3. Deploy with zero configuration
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🙏 Acknowledgments
+
+- Built with [Next.js](https://nextjs.org/)
+- Styled with [Tailwind CSS](https://tailwindcss.com/)
+- Animated with [Framer Motion](https://www.framer.com/motion/)
+- Deployed on [Vercel](https://vercel.com/)
+
+---
+
+**🤖 Generated with [Claude Code](https://claude.ai/code)**
